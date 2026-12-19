@@ -74,3 +74,46 @@ This project demonstrates that machine learning models can effectively classify 
 - Roll No: 72
 - UIN:231A001
 - YEAR: TE-AIDS
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Data-analysis-2"]
+    root --> n0["notebooks/ (1 files): Jupyter analysis notebooks"]
+    root --> n1["main.py: Main Python entrypoint"]
+    root --> n2["requirements.txt: Python dependency manifest"]
+    root --> n3["Zepto_Sentiment_Report_Tabish.pdf: PDF document"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Data-analysis-2` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 7 |
+| **Primary Languages** | Python (1), Jupyter Notebook (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `notebooks/` | Directory | 1 | Jupyter analysis notebooks |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `main.py` | File | 1 | Main Python entrypoint |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+| `Zepto_Sentiment_Report_Tabish.pdf` | File | 1 | PDF document |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
