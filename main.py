@@ -3,7 +3,6 @@
 # ==============================
 
 import pandas as pd
-import numpy as np
 import matplotlib.pyplot as plt
 import re
 import os
@@ -95,7 +94,18 @@ print("Accuracy:", accuracy_score(y_test, nb_pred))
 print(classification_report(y_test, nb_pred))
 
 
-# =========
+# ==============================
+# 7. Logistic Regression Model
+# ==============================
+lr_model = LogisticRegression(max_iter=1000)
+lr_model.fit(X_train_vec, y_train)
+
+lr_pred = lr_model.predict(X_test_vec)
+
+print("\n--- Logistic Regression ---")
+print("Accuracy:", accuracy_score(y_test, lr_pred))
+print(classification_report(y_test, lr_pred))
+
 
 # ==============================
 # 8. SVM Model
